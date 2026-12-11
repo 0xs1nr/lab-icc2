@@ -21,11 +21,11 @@ int main()
 	int v[n];
 	for(int i = 0; i < n; i++) scanf("%d", &v[i]);
 
-	output(v, n);
+//	output(v, n);
 
 	merge_sort(v, 0, n-1);
 
-	output(v, n);
+//	output(v, n);
 
 	printf("%lld\n", INV);
 
