@@ -41,29 +41,25 @@ void merge(int v[],int l, int m, int r)
 	int R[n2];
 
 	for(int i = 0; i < n1; i++)
-	{
 		L[i] = v[l + i];
-	}
 
 	for(int i = 0; i < n2; i++)
-	{
 		R[i] = v[m + 1 + i];
-	}
 
 	int i = 0;
 	int j = 0;
 	int k = l;
 
-	for(; i < n1 && j < n2; k++)
+	while(i < n1 && j < n2)
 	{
 		if(L[i] <= R[j])
 		{
-			v[k] = L[i++];
+			v[k++] = L[i++];
 		}
 		else
 		{
-			v[k] = R[j++];
-			INV += (m+1) - i;
+			v[k++] = R[j++];
+			INV += n1 - i;
 		}
 	}
 
